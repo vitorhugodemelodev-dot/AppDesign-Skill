@@ -1,53 +1,53 @@
-# DESIGN — [Nome do produto]
+# DESIGN — [Product name]
 
-> Modelo preenchível: substitua os campos. Distinguir observação, hipótese e decisão; use apenas valores e evidências reais.
+> Fillable template: replace the fields. Distinguish observation, hypothesis, and decision; use only real values and evidence.
 
-## Contexto e objetivo
-- Público e situação:
-- Problema / tarefa principal:
-- Plataformas, restrições e requisitos existentes:
-- Objetivo verificável e hipóteses pendentes:
+## Context and objective
+- Audience and situation:
+- Problem / main task:
+- Platforms, constraints, and existing requirements:
+- Verifiable objective and outstanding hypotheses:
 
-## Referências e direção
-- Referências: fonte/data/plataforma | tela/estado | evidência | interpretação | manter/mudar/testar:
-- Convenções úteis / lacuna / hipótese / forma de testar:
-- Gênero dominante / secundário, justificativa e limites:
-- Assinatura: gatilho → resposta original → benefício → evidência de sucesso:
-- Três princípios / três antiexemplos / impressão desejada em um relance:
-- Arquivo ou módulo de tokens na implementação e como manter sincronizado com este documento:
-- Referência visual/mascote: direitos, observações e lacunas não visíveis; regras derivadas e identidade original:
+## References and direction
+- References: source/date/platform | screen/state | evidence | interpretation | keep/change/test:
+- Useful conventions / gap / hypothesis / how to test:
+- Dominant / secondary genre, rationale, and limits:
+- Signature: trigger → original response → benefit → evidence of success:
+- Three principles / three anti-examples / desired first impression at a glance:
+- Token file or module in the implementation and how to keep it synchronized with this document:
+- Visual reference/mascot: rights, observations, and invisible gaps; derived rules and original identity:
 
-## Arquitetura de informação e fluxos
-- Entidades e navegação:
-- Fluxo principal (entrada → ação → resultado):
-- Telas: nome | objetivo | ação principal | saídas:
-- Jornada entre sessões: primeira visita → uso recorrente → retorno após interrupção; o que deve permanecer previsível:
-- Matriz de estados críticos: etapa e gatilho | status confirmado ou incerto | feedback e foco | dados preservados | desfazer/alternativa | próxima ação | contrato e teste:
-- Piores momentos: impacto | prevenção | retomada segura ou suporte contextual | como verificar:
-- Padrões entre telas: navegação, termos, contagens, períodos/datas e fonte comum dos dados; variantes intencionais:
-- Matriz de funcionalidades: recurso/promessa | interface | dados/origem | comportamento/contrato | persistência | segurança | teste/evidência | estado e pendência (verificado no escopo, implementado sem verificação, simulado, indisponível):
-- Interações de plataforma: elemento/ação | propósito | alternativa acessível | suporte documentado e versão | fallback | teste/dispositivo:
-- Site de apresentação, se houver: identidade compartilhada | demonstração/limitações | links e promessas verificados:
+## Information architecture and flows
+- Entities and navigation:
+- Main flow (entry → action → outcome):
+- Screens: name | objective | primary action | exits:
+- Journey across sessions: first visit → repeated use → return after interruption; what must remain predictable:
+- Critical-state matrix: step and trigger | confirmed or uncertain status | feedback and focus | preserved data | undo/alternative | next action | contract and test:
+- Worst moments: impact | prevention | safe resumption or contextual support | how to verify:
+- Cross-screen patterns: navigation, terms, counts, periods/dates, and common data source; intentional variants:
+- Feature matrix: feature/promise | interface | data/source | behavior/contract | persistence | security | test/evidence | status and outstanding work (verified within scope, implemented without verification, simulated, unavailable):
+- Platform interactions: element/action | purpose | accessible alternative | documented support and version | fallback | test/device:
+- Product site, if any: shared identity | demo/limitations | verified links and promises:
 
-## Tokens visuais
-- Cores semânticas: fundo, superfície, texto, texto secundário, marca, borda, foco, sucesso, alerta, erro; inclua valores e pares de contraste verificados.
-- Tipografia: família, fallbacks, tamanhos, peso, altura de linha e papéis.
-- Espaçamento: escala e aplicação; layout e limites de largura.
-- Formas: raio, borda, elevação e ícones.
-- Interação: estados e foco; movimento, durações/easing e fallback de redução.
-- Modo escuro ou outros temas, apenas se necessário.
+## Visual tokens
+- Semantic colors: background, surface, text, secondary text, brand, border, focus, success, warning, error; include values and verified contrast pairs.
+- Typography: family, fallbacks, sizes, weight, line height, and roles.
+- Spacing: scale and application; layout and width limits.
+- Shapes: radius, border, elevation, and icons.
+- Interaction: states and focus; motion, durations/easing, and reduced-motion fallback.
+- Dark mode or other themes, only if needed.
 
-## Componentes e estados
-Para cada componente: função, anatomia, variantes, propriedades, estados, teclado, acessibilidade e responsividade. Cubra vazio, carregamento, erro, sucesso, parcial/offline e conteúdo longo conforme aplicável.
+## Components and states
+For each component: function, anatomy, variants, properties, states, keyboard, accessibility, and responsiveness. Cover empty, loading, error, success, partial/offline, and long content as applicable.
 
-## Voz e superfícies
-- Tom e exemplos de instrução, erro e confirmação:
-- Superfície prioritária (app, widget ou atividade ao vivo) e justificativa:
-- Widget/atividade: informação e ação em relance, atualização, expiração, fallback, capacidade de plataforma e privacidade:
-- Notificação: evento, relevância, janela local, deduplicação, texto, ação, expiração, consentimento e desligamento:
+## Voice and surfaces
+- Tone and examples of instructions, errors, and confirmations:
+- Priority surface (app, widget, or live activity) and rationale:
+- Widget/activity: glanceable information and action, updates, expiration, fallback, platform capability, and privacy:
+- Notification: event, relevance, local window, deduplication, text, action, expiration, consent, and opt-out:
 
-## Verificação e registro
-- Contrastes, entrada por teclado, reflow, zoom, leitor de tela e movimento reduzido: método, resultado e pendências.
-- Decisões e trade-offs:
-- Fontes dos assets e licença:
-- Próximos testes:
+## Verification and record
+- Contrast, keyboard input, reflow, zoom, screen reader, and reduced motion: method, result, and outstanding work.
+- Decisions and trade-offs:
+- Asset sources and licenses:
+- Next tests:

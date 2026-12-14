@@ -1,6 +1,6 @@
-# Design-Skill
+# AppDesign-Skill
 
-[Português (Brasil)](README.md) · [English](README.en.md)
+[Brazilian Portuguese (pt-BR)](README.pt-BR.md) · [English](README.md)
 
 A reusable skill for app design, UX, and software architecture. It helps you turn research into a distinct visual language and carry it through user flows, components, and experiences outside the app.
 
@@ -42,7 +42,7 @@ Open your agent from the target project root and ask it to use `app-design-archi
 
 > Use the `app-design-architecture` skill to design the main flow of a mobile personal finance app for beginners. Propose a visual language, screen states, and an initial architecture.
 
-This README is available in English. The skill itself is written in Brazilian Portuguese (`metadata.language: pt-BR`).
+This README and the skill are written in English (`metadata.language: en`). The [Portuguese README](README.pt-BR.md) is in Brazilian Portuguese (pt-BR).
 
 ## Repository layout
 
@@ -58,7 +58,7 @@ app-design-architecture/
 
 Run `python app-design-architecture/scripts/validate_skill.py` from the repository root to check the skill's structure and local references. The script does not assess visual quality or full accessibility conformance.
 
-**Version 1.3.0:** adds guidance on [mobile prototypes and evaluation](app-design-architecture/references/prototipos-mobile-e-avaliacao.md): visual references, platform interactions, a real-versus-simulated feature matrix, product pages, and evidence-based comparative evaluation. Retains [perceived quality](app-design-architecture/references/qualidade-percebida.md), research, `DESIGN.md`, architecture, and accessibility guidance. The guide itself is in Portuguese.
+**Version 1.3.0:** adds guidance on [mobile prototypes and evaluation](app-design-architecture/references/mobile-prototypes-and-evaluation.md): visual references, platform interactions, a real-versus-simulated feature matrix, product pages, and evidence-based comparative evaluation. Retains [perceived quality](app-design-architecture/references/perceived-quality.md), research, `DESIGN.md`, architecture, and accessibility guidance.
 
 ## License
 

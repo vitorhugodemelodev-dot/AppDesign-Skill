@@ -1,65 +1,65 @@
-# Design-Skill
+# AppDesign-Skill
 
-[Português (Brasil)](README.md) · [English](README.en.md)
+[Brazilian Portuguese (pt-BR)](README.pt-BR.md) · [English](README.md)
 
-Skill reutilizável para design, UX e arquitetura de aplicativos. Ajuda a transformar pesquisa de categoria em uma linguagem visual própria e a aplicá-la a fluxos, componentes e superfícies fora do app.
+A reusable skill for app design, UX, and software architecture. It helps you turn research into a distinct visual language and carry it through user flows, components, and experiences outside the app.
 
-## Instalação em um comando
+## One-command installation
 
-Baixe e extraia o ZIP do GitHub ou clone o repositório. Abra o terminal na raiz do download, onde está a pasta `app-design-architecture/`, e execute **apenas o comando do destino escolhido**. Use os destinos de projeto se essa raiz for também o projeto onde o agente vai trabalhar. Se o projeto de destino estiver em outra pasta, substitua o caminho `./app-design-architecture` pelo caminho absoluto da pasta baixada (entre aspas) e rode o comando na raiz do projeto de destino.
+Download and extract the ZIP from GitHub or clone the repository. Open a terminal in the downloaded repository root, where `app-design-architecture/` is located, and run **only the command for your chosen destination**. Use project-local destinations if this directory is also the project where the agent will work. Otherwise, replace `./app-design-architecture` with the quoted absolute path to the downloaded skill folder and run the command from your target project's root.
 
-### macOS, Linux ou Git Bash
+### macOS, Linux, or Git Bash
 
 ```bash
-# Codex — somente neste projeto
+# Codex — this project only
 mkdir -p .agents/skills && cp -R ./app-design-architecture .agents/skills/
 
-# Claude Code — somente neste projeto
+# Claude Code — this project only
 mkdir -p .claude/skills && cp -R ./app-design-architecture .claude/skills/
 
-# Claude Code — para seu usuário, em todos os projetos
+# Claude Code — all projects for your user account
 mkdir -p ~/.claude/skills && cp -R ./app-design-architecture ~/.claude/skills/
 ```
 
 ### Windows PowerShell
 
 ```powershell
-# Codex — somente neste projeto
+# Codex — this project only
 New-Item -ItemType Directory -Force .agents/skills -ErrorAction Stop | Out-Null; Copy-Item -LiteralPath ./app-design-architecture -Destination .agents/skills -Recurse -Force
 
-# Claude Code — somente neste projeto
+# Claude Code — this project only
 New-Item -ItemType Directory -Force .claude/skills -ErrorAction Stop | Out-Null; Copy-Item -LiteralPath ./app-design-architecture -Destination .claude/skills -Recurse -Force
 
-# Claude Code — para seu usuário, em todos os projetos
+# Claude Code — all projects for your user account
 New-Item -ItemType Directory -Force "$HOME/.claude/skills" -ErrorAction Stop | Out-Null; Copy-Item -LiteralPath ./app-design-architecture -Destination "$HOME/.claude/skills" -Recurse -Force
 ```
 
-Copie a pasta inteira, não só o `SKILL.md`. O arquivo deve ficar em `<destino>/app-design-architecture/SKILL.md`. Se a skill já estiver instalada, os comandos podem sobrescrever arquivos de mesmo nome. Para outros agentes, consulte a documentação da plataforma para saber onde ela procura skills.
+Copy the entire folder, not just `SKILL.md`. The entry point should be at `<destination>/app-design-architecture/SKILL.md`. If the skill is already installed, these commands may overwrite files with the same names. For other agents, check their documentation for supported skill directories.
 
-## Como usar
+## Usage
 
-Abra o agente na raiz do projeto de destino e peça para usar `app-design-architecture`. Informe o objetivo, o público e a plataforma. Exemplo:
+Open your agent from the target project root and ask it to use `app-design-architecture`. Describe your goal, audience, and platform. For example:
 
-> Use a skill `app-design-architecture` para desenhar o fluxo principal de um app móvel de finanças pessoais para iniciantes. Proponha a linguagem visual, os estados das telas e a arquitetura inicial.
+> Use the `app-design-architecture` skill to design the main flow of a mobile personal finance app for beginners. Propose a visual language, screen states, and an initial architecture.
 
-A documentação do repositório tem uma [versão em inglês](README.en.md), mas o conteúdo da skill está em português do Brasil (`metadata.language: pt-BR`).
+This README and the skill are written in English (`metadata.language: en`). The [Portuguese README](README.pt-BR.md) is in Brazilian Portuguese (pt-BR).
 
-## Estrutura
+## Repository layout
 
 ```text
 app-design-architecture/
-  SKILL.md                     # instruções principais
-  references/                  # pesquisa, UX, arquitetura, validação e fontes
-  assets/                      # modelos de DESIGN e arquitetura
-  examples/                    # exemplo hipotético
-  evaluations/                 # cenários de avaliação
-  scripts/validate_skill.py    # checagem estrutural local
+  SKILL.md                     # main instructions
+  references/                  # research, UX, architecture, validation, and sources
+  assets/                      # DESIGN and architecture templates
+  examples/                    # hypothetical example
+  evaluations/                 # evaluation scenarios
+  scripts/validate_skill.py    # local structure check
 ```
 
-Para validar a estrutura, rode `python app-design-architecture/scripts/validate_skill.py` na raiz do repositório. O script verifica a estrutura e as referências locais; não avalia a qualidade visual nem a conformidade completa com requisitos de acessibilidade.
+Run `python app-design-architecture/scripts/validate_skill.py` from the repository root to check the skill's structure and local references. The script does not assess visual quality or full accessibility conformance.
 
-**Versão 1.3.0:** acrescenta o guia [protótipos mobile e avaliação](app-design-architecture/references/prototipos-mobile-e-avaliacao.md): referências visuais, interações por plataforma, matriz de recursos reais e simulados, páginas de produto e avaliação comparativa com evidências. Mantém [qualidade percebida](app-design-architecture/references/qualidade-percebida.md), pesquisa, `DESIGN.md` e orientações de arquitetura e acessibilidade.
+**Version 1.3.0:** adds guidance on [mobile prototypes and evaluation](app-design-architecture/references/mobile-prototypes-and-evaluation.md): visual references, platform interactions, a real-versus-simulated feature matrix, product pages, and evidence-based comparative evaluation. Retains [perceived quality](app-design-architecture/references/perceived-quality.md), research, `DESIGN.md`, architecture, and accessibility guidance.
 
-## Licença
+## License
 
-Distribuído sob a [Licença MIT](LICENSE).
+Distributed under the [MIT License](LICENSE).

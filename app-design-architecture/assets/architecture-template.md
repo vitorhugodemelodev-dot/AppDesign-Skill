@@ -1,39 +1,39 @@
-# Arquitetura — [Produto]
+# Architecture — [Product]
 
-## Contexto
-- Objetivos, plataformas e escopo:
-- Stack existente, restrições e integrações reais:
-- Atores, requisitos funcionais e não funcionais:
-- Hipóteses, riscos e o que não será construído:
+## Context
+- Goals, platforms, and scope:
+- Existing stack, constraints, and real integrations:
+- Actors, functional and nonfunctional requirements:
+- Hypotheses, risks, and what will not be built:
 
-## Produto e informação
-- Tarefas e fluxo principal:
-- Mapa de telas/navegação e recuperação:
-- Entidades, relações, origem da verdade e ciclo de vida:
+## Product and information
+- Tasks and main flow:
+- Screen/navigation map and recovery:
+- Entities, relationships, source of truth, and lifecycle:
 
-## Decisões arquiteturais
-- Contexto / problema:
-- Decisão e justificativa:
-- Alternativas consideradas:
-- Consequências / trade-offs:
-- Critério de revisão:
+## Architectural decisions
+- Context / problem:
+- Decision and rationale:
+- Alternatives considered:
+- Consequences / trade-offs:
+- Review criterion:
 
-## Limites do sistema
-- Apresentação, aplicação/estado, domínio e dados/infraestrutura:
-- Dependências entre módulos e organização proposta:
-- Persistência e migração, se necessárias:
+## System boundaries
+- Presentation, application/state, domain, and data/infrastructure:
+- Module dependencies and proposed organization:
+- Persistence and migration, if needed:
 
-## Contratos críticos
-| Operação | Entrada / validação | Saída | Autorização | Erro / recuperação |
+## Critical contracts
+| Operation | Input / validation | Output | Authorization | Error / recovery |
 |---|---|---|---|---|
-| [operação] | [dados] | [resultado] | [regra] | [cenário] |
+| [operation] | [data] | [result] | [rule] | [scenario] |
 
-- Concorrência, idempotência, cache e modo offline quando aplicáveis:
-- Segurança, privacidade, retenção e observabilidade:
-- Requisitos de desempenho e como medir:
+- Concurrency, idempotency, cache, and offline mode where applicable:
+- Security, privacy, retention, and observability:
+- Performance requirements and how to measure them:
 
-## Estratégia de entrega e validação
-- Corte vertical inicial e próximos incrementos:
-- Testes unitários, integração e ponta a ponta conforme riscos:
-- Acessibilidade, compatibilidade e revisão visual:
-- Riscos, mitigação, dependências e pendências:
+## Delivery and validation strategy
+- Initial vertical slice and next increments:
+- Unit, integration, and end-to-end tests according to risk:
+- Accessibility, compatibility, and visual review:
+- Risks, mitigation, dependencies, and outstanding work:
